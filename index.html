@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benteng Vredeburg</title>
+  <link rel="stylesheet" href="navbar.css" />
+</head>
+<style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.judul-vredeburg {
+  position: sticky;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Georgia', serif;
+  font-size: 5rem;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 0.2rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  z-index: 10;
+  background: transparent;
+  animation: munculDariBawah 1.2s ease-out forwards;
+  transition: opacity 0.3s ease;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  margin-bottom: 200px;
+}
+@keyframes munculDariBawah {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+
+header {
+  position: relative;
+  width: 100%;
+  height: 135vh;
+  background: url('img/home.png') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.background-slide {
+  background: url('img/home2.png') no-repeat center center/cover;
+  width: 100%;
+  height: 61%;
+  margin-top: 450px;
+  position: absolute;
+  animation: slideUp 1.5s ease-out forwards;
+  transform: translateY(100%);
+  opacity: 0;
+  z-index: 100;
+}
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+nav {
+  position: absolute;
+  top: 20px;
+  right: 50px;
+  display: flex;
+  gap: 40px;
+  font-weight: 600;
+  z-index: 10;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+.title {
+  font-size: 130px;
+  font-weight: 900;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  text-align: center;
+  z-index: 5;
+  mix-blend-mode: overlay;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+section {
+  padding: 80px 10%;
+  position: relative;
+}
+
+section h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+section p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 900px;
+}
+
+.more-btn {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.btn-selengkapnya {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-selengkapnya:hover {
+  background: #444;
+  transform: translateY(-2px);
+}
+
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    right: 20px;
+    gap: 20px;
+  }
+
+  .title {
+    font-size: 70px;
+  }
+
+  section h2 {
+    font-size: 30px;
+  }
+}
+
+</style>
+<body>
+  <header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="vredeburg-logo.png" alt="logo museum" />
+    </div>
+    <div>
+      <h1 class="site-title">Museum Benteng Vredeburg</h1>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="#Diorama">DIORAMA</a></li>
+      <li><a href="profile.html">PROFILE</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+ 
+ <script>
+  const judul = document.querySelector('.judul-vredeburg');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+      judul.style.opacity = '0';
+    } else {
+      judul.style.opacity = '1';
+    }
+  });
+</script>
+
+  <section id="profile">
+    <h2>Profil singkat</h2>
+    <p>
+      Benteng Vredeburg adalah salah satu bangunan bersejarah di Yogyakarta yang menjadi saksi perjuangan bangsa Indonesia. 
+      Awalnya benteng ini dibangun oleh pemerintah kolonial Belanda sebagai markas pertahanan, namun kini difungsikan sebagai museum sejarah perjuangan bangsa.
+    </p>
+    <div class="more-btn">
+      <a href="profile.html" class="btn-selengkapnya">Selengkapnya →</a>
+    </div>
+  </section>
+
+   <section id="Diorama">
+    <h2>Diorama</h2>
+    <p>
+      Diorama Benteng Vredeburg menyajikan kronologi sejarah perjuangan bangsa Indonesia, berawal dari masa perlawanan lokal seperti Perang Diponegoro hingga Pendudukan Jepang (Diorama I). Kemudian berlanjut ke masa Revolusi Kemerdekaan, pembentukan militer, dan perlawanan terhadap Agresi Militer Belanda I (Diorama II). Diorama selanjutnya fokus pada upaya mempertahankan kedaulatan, termasuk Serangan Umum 1 Maret (Diorama III). Terakhir, diorama menutup narasi dengan periode pasca-pengakuan kedaulatan, mencakup Pemilu pertama hingga peristiwa penting di awal Masa Orde Baru (Diorama IV).
+    </p>
+    <div class="more-btn">
+      <a href="#" class="btn-selengkapnya">Selengkapnya →</a>
+    </div>
+  </section>
+
+  <section id="Contact">
+    <h2>Contact</h2>
+    <p>
+    Alamat, telepon, email resmi, dan kritik saran
+    </p>
+    <div class="more-btn">
+      <a href="contact.html" class="btn-selengkapnya">Selengkapnya →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="logo">
+                    <img src="vredeburg-logo.png" alt="logo museum">
+                </div>
+                <h3>MUSEUM BENTENG <br> VREDEBURG YOGYAKARTA</h3>
+                <p>Terima kasih telah mengunjungi website ini.</p>
+            </div>
+            <div class="footer-right">
+                <h4>OFFICIAL INFORMATION</h4>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/museum.benteng.vredeburg" target="_blank">
+                            <span class="icon">📷</span> museum.benteng.vredeburg (IG)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:vredeburg@kemdikbud.go.id">
+                            <span class="icon">📧</span> vredeburg@kemendikbud.go.id
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://vredeburg.id" target="_blank">
+                            <span class="icon">🌐</span> https://vredeburg.id
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr>
+            <p>2025 © PWM A Kelompok 3 | All Right Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
